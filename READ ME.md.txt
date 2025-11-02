@@ -1,0 +1,86 @@
+Library Management System
+=================================
+A simple Library Management System built using Python and SQLite3 to manage books, members, and issue/return records efficiently.
+
+=======Features:==============
+
+Add, update, and view books
+
+Add and view members
+
+Issue and return books with fine calculation
+
+View fine reports
+
+Member can search books and view issued history
+
+=======Technologies Used:=========
+
+Python
+
+SQLite3 (local database)
+
+Tabulate (for formatted tables)
+
+==========Database Schema:============
+
+Tables:
+
+Admin
+
+username (TEXT)
+
+password (TEXT)
+
+Book
+
+book_id (INTEGER, PK)
+
+title (TEXT)
+
+author (TEXT)
+
+quantity (INTEGER)
+
+Member
+
+member_id (INTEGER, PK)
+
+name (TEXT)
+
+email (TEXT UNIQUE)
+
+IssueReturn
+
+issue_id (INTEGER, PK)
+
+member_id (FK)
+
+book_id (FK)
+
+issue_date (TEXT)
+
+return_date (TEXT)
+
+fine (REAL)
+
+========How to Run the Project===============
+
+Install Python (version 3.8 or above)
+
+Open terminal and run:
+pip install tabulate
+
+Run the project:
+python "Library management system.py"
+
+Login with:
+Username: admin
+Password: lib123
+
+
+
+
+============================================
+Author:
+KHADEEJA NUSRATH T
